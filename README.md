@@ -3,7 +3,7 @@
 **Software Engineer .NET** · C# · ASP.NET Core · EF Core · PostgreSQL · Docker
 Mendoza, Argentina · Remote / hybrid · Spanish / English
 
-From Excel to e-commerce: I build software that keeps catalog, stock, orders, and payments in order. **VaultShop** is my main case study — an ASP.NET Core e-commerce platform with PostgreSQL, Docker, and Nginx HTTPS, Stripe and Mercado Pago payments, 821 tests, CI on every push, and my own deploy on an Ubuntu VPS.
+From Excel to e-commerce: I build software that keeps catalog, stock, orders, and payments in order. **VaultShop** is my main case study — an ASP.NET Core 10 e-commerce platform with PostgreSQL, Docker, and Nginx HTTPS, Stripe / Mercado Pago / Bank Transfer, 901 tests, CI on every push, and my own deploy on an Ubuntu VPS.
 
 I also ship frontend work with Astro and TypeScript. Case study and client work: [evaldez.ar](https://evaldez.ar).
 

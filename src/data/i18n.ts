@@ -88,7 +88,7 @@ export const homeContent = {
     meta: {
       title: 'Emmanuel Valdez | Software Engineer .NET',
       description:
-        'Software Engineer .NET en Mendoza. VaultShop: e-commerce en ASP.NET Core con PostgreSQL, Docker, pagos con Stripe y Mercado Pago, 821 tests y deploy propio.',
+        'Software Engineer .NET en Mendoza. VaultShop: e-commerce en ASP.NET Core 10 con PostgreSQL, Docker, pagos con Stripe y Mercado Pago, 901 tests y deploy propio.',
     },
     sections: {
       experience: 'Experiencia',
@@ -106,7 +106,7 @@ export const homeContent = {
           class: 'text-note-blue',
         },
         {
-          text: 'software que ordena catálogo, stock, pedidos y pagos. 821 tests y deploy propio.',
+          text: 'software que ordena catálogo, stock, pedidos y pagos. 901 tests y deploy propio.',
         },
         {
           text: ' También frontend con Astro y TypeScript.',
@@ -190,10 +190,10 @@ export const homeContent = {
           highlights: [
             'Infraestructura: Docker Compose, Nginx HTTPS, backups automatizados y restore verificado.',
             'Pagos: Stripe, Mercado Pago y transferencia, con webhooks firmados y reconciliación.',
-            'Calidad: 821 tests, CI en cada push y health check en la demo.',
+            'Calidad: 901 tests, CI en cada push y health check en la demo.',
           ],
           metrics: [
-            { value: '821', label: 'tests' },
+            { value: '901', label: 'tests' },
             { value: '3', label: 'medios de pago' },
             { value: 'CI/CD', label: 'GitHub Actions' },
           ],
@@ -207,7 +207,7 @@ export const homeContent = {
         {
           title: 'Pastelería Ivanna',
           description:
-            'Sitio para una pastelería real: catálogo, contenido en Astro Content Collections, imágenes optimizadas y pedidos por WhatsApp. Deploy automático con CI/CD.',
+            'Landing de pastelería real en Mendoza: catálogo de 19 tortas en Astro Content Collections, astro:assets con WebP responsive, paleta propia y conversión directa a WhatsApp. Deploy en GHCR + Docker + Nginx.',
           link: 'https://pasteleriaivanna.evaldez.ar',
           github: 'https://github.com/Emmanuel-Valdez/Pasteleria_Ivanna',
           image: '/projects/pasteleria-ivanna.png',
@@ -215,13 +215,13 @@ export const homeContent = {
           tags: ['Astro', 'TypeScript', 'Tailwind'],
         },
         {
-          title: 'Tarjeta de invitación: cumpleaños temático de disfraces',
+          title: 'Tarjeta Cumple — fiesta en el cine',
           description:
-            'Invitación digital por encargo para un evento privado: RSVP, playlist colaborativa y concurso votado por los invitados. Astro SSR, TypeScript, SQLite y Docker.',
+            'Invitación web para evento privado (juli30.evaldez.ar): RSVP, playlist colaborativa, concurso de premios Oscar votado con máquina de estados idle→open→closed y fotos candidatas. Astro 7 SSR + Drizzle SQLite + sharp + Docker.',
           link: 'https://juli30.evaldez.ar',
           github: 'https://github.com/Emmanuel-Valdez/tarjetacumple',
           image: '/projects/tarjeta-cumple.svg',
-          imageAlt: 'Portada ilustrativa de la tarjeta de cumpleaños temático de disfraces: composición abstracta con motivo de cine, no es una captura del sitio',
+          imageAlt: 'Portada ilustrativa de la tarjeta de cumpleaños temática fiesta en el cine: composición abstracta con motivo de cine, no es una captura del sitio',
           tags: ['Astro', 'TypeScript', 'SQLite', 'Tailwind'],
         },
       ],
@@ -268,7 +268,7 @@ export const homeContent = {
       items: [
         { label: 'Demo en vivo', value: 'vaultshop.evaldez.ar', href: 'https://vaultshop.evaldez.ar' },
         { label: 'GitHub', value: 'github.com/Emmanuel-Valdez/VaultShop', href: 'https://github.com/Emmanuel-Valdez/VaultShop' },
-        { label: 'CI', value: 'GitHub Actions — 821 tests', href: 'https://github.com/Emmanuel-Valdez/VaultShop/actions' },
+        { label: 'CI', value: 'GitHub Actions — 901 tests', href: 'https://github.com/Emmanuel-Valdez/VaultShop/actions' },
       ],
       docsLabel: 'Runbook y arquitectura',
       docsHref: 'https://github.com/Emmanuel-Valdez/VaultShop/tree/main/docs',
@@ -278,7 +278,7 @@ export const homeContent = {
     meta: {
       title: 'Emmanuel Valdez | Software Engineer .NET',
       description:
-        'Software Engineer .NET based in Mendoza. VaultShop: an ASP.NET Core e-commerce app with PostgreSQL, Docker, Stripe and Mercado Pago payments, 821 tests, and my own deploy.',
+        'Software Engineer .NET based in Mendoza. VaultShop: an ASP.NET Core 10 e-commerce app with PostgreSQL, Docker, Stripe and Mercado Pago payments, 901 tests, and my own deploy.',
     },
     sections: {
       experience: 'Experience',
@@ -296,7 +296,7 @@ export const homeContent = {
           class: 'text-note-blue',
         },
         {
-          text: 'software that keeps catalog, stock, orders, and payments in order. 821 tests and my own deploy.',
+          text: 'software that keeps catalog, stock, orders, and payments in order. 901 tests and my own deploy.',
         },
         {
           text: ' Also frontend with Astro and TypeScript.',
@@ -380,10 +380,10 @@ export const homeContent = {
           highlights: [
             'Infrastructure: Docker Compose, Nginx HTTPS, automated backups, and verified restore.',
             'Payments: Stripe, Mercado Pago, and bank transfer, with signed webhooks and reconciliation.',
-            'Quality: 821 tests, CI on every push, and a health check on the demo.',
+            'Quality: 901 tests, CI on every push, and a health check on the demo.',
           ],
           metrics: [
-            { value: '821', label: 'tests' },
+            { value: '901', label: 'tests' },
             { value: '3', label: 'payment methods' },
             { value: 'CI/CD', label: 'GitHub Actions' },
           ],
@@ -397,7 +397,7 @@ export const homeContent = {
         {
           title: 'Pastelería Ivanna',
           description:
-            'Website for a real bakery: catalog, Astro Content Collections, optimized images, and WhatsApp orders. Automated CI/CD deploy.',
+            'Landing page for a real bakery in Mendoza: 19 cakes in Astro Content Collections, astro:assets with responsive WebP, custom palette and direct WhatsApp conversion. GHCR + Docker + Nginx deploy.',
           link: 'https://pasteleriaivanna.evaldez.ar',
           github: 'https://github.com/Emmanuel-Valdez/Pasteleria_Ivanna',
           image: '/projects/pasteleria-ivanna.png',
@@ -405,13 +405,13 @@ export const homeContent = {
           tags: ['Astro', 'TypeScript', 'Tailwind'],
         },
         {
-          title: 'Invitation card: costume-themed birthday party',
+          title: 'Tarjeta Cumple — cinema party',
           description:
-            'Commissioned digital invitation for a private event: RSVP, collaborative playlist, and a guest-voted contest. Astro SSR, TypeScript, SQLite, and Docker.',
+            'Private event web invitation (juli30.evaldez.ar): RSVP, collaborative playlist, Oscar-style award contest with idle→open→closed state machine and candidate photos. Astro 7 SSR + Drizzle SQLite + sharp + Docker.',
           link: 'https://juli30.evaldez.ar',
           github: 'https://github.com/Emmanuel-Valdez/tarjetacumple',
           image: '/projects/tarjeta-cumple.svg',
-          imageAlt: 'Illustrative cover for the costume-themed birthday invitation: an abstract cinema-themed composition, not a screenshot of the site',
+          imageAlt: 'Illustrative cover for the cinema-themed birthday invitation: an abstract cinema composition, not a screenshot of the site',
           tags: ['Astro', 'TypeScript', 'SQLite', 'Tailwind'],
         },
       ],
@@ -458,7 +458,7 @@ export const homeContent = {
       items: [
         { label: 'Live demo', value: 'vaultshop.evaldez.ar', href: 'https://vaultshop.evaldez.ar' },
         { label: 'GitHub', value: 'github.com/Emmanuel-Valdez/VaultShop', href: 'https://github.com/Emmanuel-Valdez/VaultShop' },
-        { label: 'CI', value: 'GitHub Actions — 821 tests', href: 'https://github.com/Emmanuel-Valdez/VaultShop/actions' },
+        { label: 'CI', value: 'GitHub Actions — 901 tests', href: 'https://github.com/Emmanuel-Valdez/VaultShop/actions' },
       ],
       docsLabel: 'Runbook and architecture',
       docsHref: 'https://github.com/Emmanuel-Valdez/VaultShop/tree/main/docs',
@@ -471,7 +471,7 @@ export const vaultshopContent = {
     meta: {
       title: 'Caso de estudio VaultShop - ASP.NET Core, PostgreSQL y e-commerce',
       description:
-        'Caso de estudio de VaultShop, aplicación e-commerce desplegada en VPS real con ASP.NET Core 8 MVC, Entity Framework Core, PostgreSQL, Docker Compose, MinIO, Stripe, Mercado Pago, Google OAuth y Nginx HTTPS.',
+        'Caso de estudio de VaultShop, aplicación e-commerce desplegada en VPS real con ASP.NET Core 10 MVC, Entity Framework Core, PostgreSQL, Docker Compose, MinIO, Stripe, Mercado Pago, Google OAuth y Nginx HTTPS.',
       image: '/projects/vaultshop/storefront.webp',
     },
     backHref: '/#projects',
@@ -479,7 +479,7 @@ export const vaultshopContent = {
     eyebrow: 'Caso de estudio · ASP.NET Core + PostgreSQL + VPS',
     title: 'VaultShop',
     intro:
-      'VaultShop es la plataforma backend que construí para Ukiyo Studio. Es una aplicación ASP.NET Core 8 MVC desplegada en un VPS Ubuntu real con PostgreSQL, Docker Compose, MinIO, Stripe, Mercado Pago, transferencia bancaria, Identity + Google OAuth y Nginx HTTPS.',
+      'VaultShop es la plataforma backend que construí para Ukiyo Studio. Es una aplicación ASP.NET Core 10 MVC desplegada en un VPS Ubuntu real con PostgreSQL, Docker Compose, MinIO, Stripe, Mercado Pago, transferencia bancaria, Identity + Google OAuth y Nginx HTTPS.',
     buttons: {
       demo: 'Ver tienda en vivo',
       code: 'Ver código en GitHub',
@@ -491,7 +491,7 @@ export const vaultshopContent = {
         { label: 'Seguridad de conexión', value: '🔒 HTTPS' },
         { label: 'Estado de respaldo', value: '✓ Backup tested' },
         { label: 'Despliegue', value: '● Docker Compose' },
-        { label: 'Tests automatizados', value: '✓ 821 tests' },
+        { label: 'Tests automatizados', value: '✓ 901 tests' },
       ],
     },
     heroImageAlt: 'Captura real de VaultShop con catálogo de productos',
@@ -700,7 +700,7 @@ export const vaultshopContent = {
         'La estructura separa interfaz, reglas, datos e integraciones sin ocultar que el proyecto sigue siendo un monolito MVC mantenible.',
       items: [
         { layer: 'Interfaz', items: ['Tienda pública', 'Panel administrativo', 'Localización ES/EN'] },
-        { layer: 'Aplicación', items: ['ASP.NET Core 8 MVC', 'Identity y roles', 'Reglas de precios'] },
+        { layer: 'Aplicación', items: ['ASP.NET Core 10 MVC', 'Identity y roles', 'Reglas de precios'] },
         { layer: 'Datos', items: ['Entity Framework Core', 'PostgreSQL', 'PricingCalculatorService'] },
         { layer: 'Servicios externos', items: ['Stripe', 'Mercado Pago', 'Google OAuth'] },
       ],
@@ -797,7 +797,7 @@ export const vaultshopContent = {
         'Migraciones, seed data y configuración para asegurar que la calculadora tenga filas base válidas.',
       ],
       stack: [
-        'ASP.NET Core 8 MVC',
+        'ASP.NET Core 10 MVC',
         'Entity Framework Core + PostgreSQL',
         'ASP.NET Core Identity',
         'Stripe + Mercado Pago + Transferencia bancaria',
@@ -936,7 +936,7 @@ export const vaultshopContent = {
     meta: {
       title: 'VaultShop Case Study - ASP.NET Core, PostgreSQL and e-commerce',
       description:
-        'Case study for VaultShop, an e-commerce application deployed on a real VPS with ASP.NET Core 8 MVC, Entity Framework Core, PostgreSQL, Docker Compose, MinIO, Stripe, Mercado Pago, Google OAuth, and Nginx HTTPS.',
+        'Case study for VaultShop, an e-commerce application deployed on a real VPS with ASP.NET Core 10 MVC, Entity Framework Core, PostgreSQL, Docker Compose, MinIO, Stripe, Mercado Pago, Google OAuth, and Nginx HTTPS.',
       image: '/projects/vaultshop/storefront.webp',
     },
     backHref: '/en/#projects',
@@ -944,7 +944,7 @@ export const vaultshopContent = {
     eyebrow: 'Case study · ASP.NET Core + PostgreSQL + VPS',
     title: 'VaultShop',
     intro:
-      'VaultShop is the backend platform I built for Ukiyo Studio. It is an ASP.NET Core 8 MVC application deployed on a real Ubuntu VPS with PostgreSQL, Docker Compose, MinIO, Stripe, Mercado Pago, bank transfer, Identity + Google OAuth, and Nginx HTTPS.',
+      'VaultShop is the backend platform I built for Ukiyo Studio. It is an ASP.NET Core 10 MVC application deployed on a real Ubuntu VPS with PostgreSQL, Docker Compose, MinIO, Stripe, Mercado Pago, bank transfer, Identity + Google OAuth, and Nginx HTTPS.',
     buttons: {
       demo: 'View live store',
       code: 'View code on GitHub',
@@ -956,7 +956,7 @@ export const vaultshopContent = {
         { label: 'Connection security', value: '🔒 HTTPS' },
         { label: 'Backup status', value: '✓ Backup tested' },
         { label: 'Deployment', value: '● Docker Compose' },
-        { label: 'Automated tests', value: '✓ 821 tests' },
+        { label: 'Automated tests', value: '✓ 901 tests' },
       ],
     },
     heroImageAlt: 'Real screenshot of VaultShop with product catalog',
@@ -1165,7 +1165,7 @@ export const vaultshopContent = {
         'The structure separates interface, rules, data, and integrations while keeping the project as a maintainable MVC monolith.',
       items: [
         { layer: 'Interface', items: ['Public store', 'Admin panel', 'ES/EN localization'] },
-        { layer: 'Application', items: ['ASP.NET Core 8 MVC', 'Identity and roles', 'Pricing rules'] },
+        { layer: 'Application', items: ['ASP.NET Core 10 MVC', 'Identity and roles', 'Pricing rules'] },
         { layer: 'Data', items: ['Entity Framework Core', 'PostgreSQL', 'PricingCalculatorService'] },
         { layer: 'External services', items: ['Stripe', 'Mercado Pago', 'Google OAuth'] },
       ],
@@ -1262,7 +1262,7 @@ export const vaultshopContent = {
         'Migrations, seed data, and configuration to ensure the calculator has valid base rows.',
       ],
       stack: [
-        'ASP.NET Core 8 MVC',
+        'ASP.NET Core 10 MVC',
         'Entity Framework Core + PostgreSQL',
         'ASP.NET Core Identity',
         'Stripe + Mercado Pago + Bank Transfer',
