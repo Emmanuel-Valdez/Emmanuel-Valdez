@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "targets": [
+    "opencode"
+  ],
+  "skills": [
+    "astro",
+    "tailwind-css-patterns",
+    "typescript-advanced-types",
+    "seo",
+    "accessibility",
+    "frontend-design",
+    "emil-design-eng",
+    "transitions-dev",
+    "webapp-testing",
+    "git-commit-assistant"
+  ]
+}
